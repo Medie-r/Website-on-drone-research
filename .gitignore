@@ -1,0 +1,11 @@
+# Word documents
+*.docx
+*.doc
+
+# OS garbage
+Thumbs.db
+.DS_Store
+
+# IDE folders
+.idea/
+.vscode/
