@@ -49,6 +49,6 @@ A comprehensive three-phase project exploring drone technology. This project sta
 
 ## How to View
 1. Clone the repository
-2. Open `Phase-3-Website/index.html` in your browser
+2. Open [`Phase-3-Website/index.html`](https://github.com/Medie-r/Website-on-drone-research/tree/main/Phase%203/Website) in your browser
 3. Explore the research and planning documents
   
